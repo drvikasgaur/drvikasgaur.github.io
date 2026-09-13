@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Vikas Gaur — Clinical AI, Digital Mental Health, Medical Imaging and Health Informatics portfolio." />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Dr. Vikas Gaur | Clinical AI & Digital Health</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home">
+        <span class="brand-mark">VG</span>
+        <span class="brand-text">Vikas Gaur</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#featured">Projects</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Clinical AI • Digital Mental Health • Medical Imaging</div>
+          <h1>Building practical AI tools for healthcare.</h1>
+          <p class="hero-lead">
+            I am a psychiatrist and clinical informatician working at the intersection of
+            <strong>medicine, artificial intelligence, health informatics, and digital health</strong>.
+            My portfolio includes AI-assisted mental-health screening, medical imaging systems,
+            neuroimaging tools, conversational AI, Android applications, research technology,
+            and clinical decision-support prototypes.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#featured">Explore projects</a>
+            <a class="btn secondary" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-pills">
+            <span>Psychiatry</span>
+            <span>Clinical AI</span>
+            <span>Health Informatics</span>
+            <span>Medical Imaging</span>
+            <span>LLMs</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-label">Focus</div>
+          <div class="metric">
+            <span class="metric-number">AI</span>
+            <span class="metric-label">Clinical decision support</span>
+          </div>
+          <div class="metric">
+            <span class="metric-number">CV</span>
+            <span class="metric-label">Medical imaging & computer vision</span>
+          </div>
+          <div class="metric">
+            <span class="metric-number">LLM</span>
+            <span class="metric-label">Generative & agentic AI</span>
+          </div>
+          <div class="metric">
+            <span class="metric-number">IT</span>
+            <span class="metric-label">Research & health informatics</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split">
+        <div>
+          <div class="section-kicker">About</div>
+          <h2>Clinical problem first. Technology second.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            My work focuses on translating emerging technologies into systems that are clinically useful,
+            explainable, scalable, and practical for healthcare professionals, researchers, students, and patients.
+          </p>
+          <p>
+            Rather than treating AI as an isolated model, I increasingly build complete workflows:
+            <strong>data capture → model inference → safety checks → explanation → reporting → validation → deployment.</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="featured">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Featured work</div>
+            <h2>Clinical AI & Digital Health Portfolio</h2>
+          </div>
+          <div class="filter-row" id="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="mental-health">Mental Health</button>
+            <button class="filter" data-filter="imaging">Medical Imaging</button>
+            <button class="filter" data-filter="llm">Generative AI</button>
+            <button class="filter" data-filter="mobile">Mobile</button>
+            <button class="filter" data-filter="research">Research Tech</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card featured-card" data-category="mental-health research">
+            <div class="card-topline"><span class="status working">Working Prototype</span><span class="index">01</span></div>
+            <h3>MindScreen</h3>
+            <p class="project-subtitle">AI-Assisted Mental Health Screening</p>
+            <p>33-item neural-network screening platform with probability outputs, institutional workflows, safety escalation, research logging and batch analysis.</p>
+            <div class="tags"><span>PyTorch</span><span>Gradio</span><span>Hugging Face</span><span>Clinical AI</span></div>
+          </article>
+
+          <article class="project-card" data-category="mental-health llm">
+            <div class="card-topline"><span class="status experimental">Experimental</span><span class="index">02</span></div>
+            <h3>ASHA</h3>
+            <p class="project-subtitle">AI-Guided CBT Assistant</p>
+            <p>Structured conversational mental-health assistant using CBT-informed dialogue, streaming responses, model routing and voice experimentation.</p>
+            <div class="tags"><span>LLMs</span><span>OpenRouter</span><span>Python</span><span>CBT</span></div>
+          </article>
+
+          <article class="project-card" data-category="imaging research">
+            <div class="card-topline"><span class="status working">Working System</span><span class="index">03</span></div>
+            <h3>TB X-Ray AI</h3>
+            <p class="project-subtitle">Multi-Model Tuberculosis Decision Support</p>
+            <p>Chest X-ray screening pipeline combining TB classification, lung segmentation, visual foundation models, Grad-CAM and consensus logic.</p>
+            <div class="tags"><span>EfficientNet</span><span>U-Net</span><span>Grad-CAM</span><span>C-RADIO</span></div>
+          </article>
+
+          <article class="project-card" data-category="imaging research">
+            <div class="card-topline"><span class="status trained">Trained Models</span><span class="index">04</span></div>
+            <h3>Ophthalmic AI Platform</h3>
+            <p class="project-subtitle">Retina, Cataract, Glaucoma & DR</p>
+            <p>Integrated ophthalmic AI work spanning eye detection, cataract classification, glaucoma screening, diabetic retinopathy and retinal multi-label analysis.</p>
+            <div class="tags"><span>YOLO</span><span>PyTorch</span><span>RETFound</span><span>Computer Vision</span></div>
+          </article>
+
+          <article class="project-card featured-card" data-category="imaging research">
+            <div class="card-topline"><span class="status working">Advanced Prototype</span><span class="index">05</span></div>
+            <h3>Brain MRI Atlas</h3>
+            <p class="project-subtitle">Lesion Localizer & Neuroanatomy Platform</p>
+            <p>Three-plane MRI viewer with lesion painting, MNI registration, atlas localization, volumetry, tract analysis and teaching workflows.</p>
+            <div class="tags"><span>Nilearn</span><span>NIfTI</span><span>MNI</span><span>Neuroimaging</span></div>
+          </article>
+
+          <article class="project-card" data-category="llm mental-health research">
+            <div class="card-topline"><span class="status working">Working Pipeline</span><span class="index">06</span></div>
+            <h3>Digital Rorschach</h3>
+            <p class="project-subtitle">AI-Assisted Psychological Assessment</p>
+            <p>Digital assessment workflow with structured scoring, AI-assisted interpretation, agentic analysis, auditability and automated PDF reports.</p>
+            <div class="tags"><span>React</span><span>Node.js</span><span>Firebase</span><span>LLMs</span></div>
+          </article>
+
+          <article class="project-card" data-category="mobile mental-health">
+            <div class="card-topline"><span class="status dev">Mobile App</span><span class="index">07</span></div>
+            <h3>CalmNest</h3>
+            <p class="project-subtitle">Android Anxiety Management App</p>
+            <p>Mobile mental-wellbeing application with Android release, signing, closed testing and Play Console deployment workflows.</p>
+            <div class="tags"><span>Android</span><span>Kotlin</span><span>Play Console</span></div>
+          </article>
+
+          <article class="project-card" data-category="mobile research">
+            <div class="card-topline"><span class="status dev">Android App</span><span class="index">08</span></div>
+            <h3>PulmoPrep</h3>
+            <p class="project-subtitle">Lung Auscultation Learning</p>
+            <p>Case-based Android medical-education app using respiratory sounds and interactive learning workflows.</p>
+            <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Medical Education</span></div>
+          </article>
+
+          <article class="project-card" data-category="research llm">
+            <div class="card-topline"><span class="status working">Operational</span><span class="index">09</span></div>
+            <h3>Thesis2Article</h3>
+            <p class="project-subtitle">AI-Assisted Academic Workflow</p>
+            <p>Web-based academic service platform for structured thesis processing, manuscript preparation, expert review and research document workflows.</p>
+            <div class="tags"><span>Web</span><span>LLMs</span><span>Automation</span><span>Publishing</span></div>
+          </article>
+
+          <article class="project-card" data-category="research">
+            <div class="card-topline"><span class="status experimental">Research</span><span class="index">10</span></div>
+            <h3>Digital Biomarkers</h3>
+            <p class="project-subtitle">Wearable Stress & Anxiety Monitoring</p>
+            <p>Research framework combining heart rate, HRV, sleep, accelerometry and behavioural signals for clinically meaningful stress monitoring.</p>
+            <div class="tags"><span>Wearables</span><span>HRV</span><span>Digital Health</span></div>
+          </article>
+
+          <article class="project-card" data-category="research llm">
+            <div class="card-topline"><span class="status experimental">Exploratory</span><span class="index">11</span></div>
+            <h3>Biomedical Evidence Assistant</h3>
+            <p class="project-subtitle">AI-Assisted Evidence Retrieval</p>
+            <p>Exploration of LLM-assisted biomedical literature retrieval, synthesis, structured evidence summaries and clinical knowledge workflows.</p>
+            <div class="tags"><span>LLMs</span><span>PubMed</span><span>Evidence Synthesis</span></div>
+          </article>
+
+          <article class="project-card" data-category="research">
+            <div class="card-topline"><span class="status experimental">Prototype</span><span class="index">12</span></div>
+            <h3>3D Anatomy Atlas</h3>
+            <p class="project-subtitle">Interactive Medical Education</p>
+            <p>Browser-based 3D skeletal anatomy platform with interactive bones, anatomical landmarks and future mobile-ready architecture.</p>
+            <div class="tags"><span>React</span><span>Three.js</span><span>WebGL</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section-kicker">Evolution</div>
+        <h2>From digital tools to integrated clinical AI systems</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">2026</div>
+            <div>
+              <h3>Integrated Clinical AI</h3>
+              <p>MindScreen Institutional, Brain MRI Atlas, ASHA, ophthalmic AI, TB X-Ray AI, agentic Rorschach, digital biomarkers, 3D anatomy and research automation.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2025–26</div>
+            <div>
+              <h3>Generative AI & Decision Support</h3>
+              <p>AI psychotherapist experiments, biomedical evidence assistants, multimodal radiology concepts and clinical knowledge systems.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>Digital Health Foundations</h3>
+              <p>Bilingual mental-health screening, PulmoPrep, HeartSoundClassifier, Android development, medical audio processing and deployment infrastructure.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="stack">
+      <div class="container">
+        <div class="section-kicker">Technology</div>
+        <h2>Selected stack</h2>
+        <div class="stack-grid">
+          <div class="stack-card"><h3>AI / ML</h3><p>PyTorch · Neural Networks · CNNs · Foundation Models · LLMs · Agentic AI</p></div>
+          <div class="stack-card"><h3>Medical Imaging</h3><p>NIfTI · DICOM · MRI Registration · Segmentation · Grad-CAM · Neuroimaging Atlases</p></div>
+          <div class="stack-card"><h3>Web</h3><p>Next.js · React · Node.js · Express · Gradio · Firebase · Firestore</p></div>
+          <div class="stack-card"><h3>Mobile</h3><p>Android · Kotlin · Jetpack Compose · Google Play Console</p></div>
+          <div class="stack-card"><h3>Research</h3><p>Python · Pandas · Statistical Analysis · Excel/CSV · Research Automation</p></div>
+          <div class="stack-card"><h3>Deployment</h3><p>Hugging Face · Cloud workflows · OpenRouter · GitHub Pages · API integration</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section philosophy">
+      <div class="container">
+        <blockquote>
+          “The question is not simply whether AI can do something, but whether it can solve a meaningful clinical problem safely, transparently and usefully.”
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-card">
+        <div>
+          <div class="section-kicker">Connect</div>
+          <h2>Clinical AI, Digital Health & Research Collaboration</h2>
+          <p>
+            I am interested in collaborations involving clinical AI, digital mental health,
+            medical imaging, computational psychiatry, health informatics and responsible AI deployment.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn primary" href="https://www.drvikasgaur.com" target="_blank" rel="noreferrer">Personal Website</a>
+          <a class="btn secondary" href="https://github.com/drvikasgaur/" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/drvikasgaur/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="container note">
+        <strong>Profiles:</strong> <a href="https://www.drvikasgaur.com" target="_blank" rel="noreferrer">drvikasgaur.com</a> ·
+        <a href="https://github.com/drvikasgaur/" target="_blank" rel="noreferrer">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/drvikasgaur/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Dr. Vikas Gaur</span>
+      <span>Clinical AI • Digital Health • Health Informatics</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
